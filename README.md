@@ -1,5 +1,4 @@
-#Capstone 3
-
+# Capstone 3
 
 The purpose of this project is to analyze EmporiUm's sales performance over the last four years using Power BI. The report will focus on three regions: Florida, Texas, and South Carolina.
 
